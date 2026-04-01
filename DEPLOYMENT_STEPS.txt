@@ -1,0 +1,15 @@
+SKILL-13 Deployment Steps
+
+1. React Build:
+   npm install
+   npm run build
+
+2. Spring Boot:
+   mvn clean package
+   java -jar target/app.jar
+
+3. Deploy:
+   Copy React build to Nginx or Spring Boot static folder
+
+4. Test:
+   Open browser and verify API integration
